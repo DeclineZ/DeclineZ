@@ -1,4 +1,3 @@
-### Hi, I'm Timmy
-https://thiramet.vercel.app/
+### Hi
 ---
 [Contact Me](mailto:thirametdev@gmail.com)
